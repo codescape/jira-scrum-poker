@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/maven-v4_0_0.xsd">
     <modelVersion>4.0.0</modelVersion>
 
     <groupId>de.codescape.jira.plugins</groupId>
@@ -16,7 +16,7 @@
 
     <organization>
         <name>codescape</name>
-        <url>http://www.codescape.de</url>
+        <url>https://www.codescape.de</url>
     </organization>
 
     <developers>
@@ -30,22 +30,22 @@
     <licenses>
         <license>
             <name>The Apache Software License, Version 2.0</name>
-            <url>http://www.apache.org/licenses/LICENSE-2.0.txt</url>
+            <url>https://www.apache.org/licenses/LICENSE-2.0.txt</url>
         </license>
     </licenses>
 
     <properties>
         <!-- Java version -->
-        <java.version>21</java.version>
+        <java.version>25</java.version>
         <maven.compiler.release>${java.version}</maven.compiler.release>
 
         <!-- Jira versions -->
-        <jira.version>11.3.1</jira.version>
+        <jira.version>12.0.0</jira.version>
 
         <!-- Plugin versions (keep in sync with jira-project) -->
-        <amps.version>9.1.1</amps.version>
-        <platform.spring-scanner.version>6.0.0</platform.spring-scanner.version>
-        <platform.version>8.2.1</platform.version>
+        <amps.version>9.13.2</amps.version>
+        <platform.spring-scanner.version>7.0.0</platform.spring-scanner.version>
+        <platform.version>9.0.11</platform.version>
 
         <!-- Source encoding -->
         <project.reporting.outputEncoding>UTF-8</project.reporting.outputEncoding>
@@ -170,11 +170,6 @@
             <artifactId>jackson-annotations</artifactId>
             <scope>provided</scope>
         </dependency>
-        <dependency>
-            <groupId>com.fasterxml.jackson.core</groupId>
-            <artifactId>jackson-databind</artifactId>
-            <scope>provided</scope>
-        </dependency>
 
         <!-- Test dependencies -->
         <dependency>
@@ -248,6 +243,7 @@
             <plugin>
                 <groupId>com.atlassian.maven.plugins</groupId>
                 <artifactId>jira-maven-plugin</artifactId>
+                <version>${amps.version}</version>
                 <extensions>true</extensions>
                 <configuration>
                     <skipRestDocGeneration>true</skipRestDocGeneration>
@@ -310,7 +306,7 @@
             <plugin>
                 <groupId>org.apache.maven.plugins</groupId>
                 <artifactId>maven-antrun-plugin</artifactId>
-                <version>3.1.0</version>
+                <version>3.2.0</version>
                 <executions>
                     <execution>
                         <phase>package</phase>
@@ -414,11 +410,73 @@
             </activation>
             <repositories>
                 <repository>
+                    <id>maven-central</id>
+                    <name>Maven Central</name>
+                    <url>https://repo1.maven.org/maven2/</url>
+                </repository>
+                <repository>
+                    <id>atlassian-proxy</id>
+                    <name>Atlassian Maven 2 Proxy</name>
+                    <url>https://packages.atlassian.com/artifactory/maven-atlassian-all/ </url>
+                </repository>
+                <repository>
+                    <id>terracotta</id>
+                    <name>Terracotta</name>
+                    <url>https://repo.terracotta.org/maven2/</url>
+                </repository>
+                <repository>
+                    <id>gradle-plugins</id>
+                    <name>Gragle Plugins</name>
+                    <url>https://plugins.gradle.org/m2/</url>
+                </repository>
+                <repository>
+                    <id>mulesoft</id>
+                    <name>Mulesoft</name>
+                    <url>https://maven.anypoint.mulesoft.com/api/v1/maven/</url>
+                </repository>
+                <repository>
+                    <id>aspose</id>
+                    <name>Aspose</name>
+                    <url>https://releases.aspose.com/java/repo/</url>
+                </repository>
+                <repository>
+                    <id>clojars</id>
+                    <name>Clojars</name>
+                    <url>https://clojars.org/repo/</url>
+                </repository>
+                <repository>
+                    <id>sonatype forge</id>
+                    <name>Sonatype forge</name>
+                    <url>https://repository.sonatype.org/content/repositories/forge/</url>
+                </repository>
+                <repository>
+                    <id>mulesoft-releases</id>
+                    <name>Mulesoft Releases</name>
+                    <url>https://repository.mulesoft.org/releases/</url>
+                </repository>
+                <repository>
+                    <id>mulesoft-public</id>
+                    <name>mulesoft public</name>
+                    <url>https://repository.mulesoft.org/nexus/content/repositories/public/</url>
+                </repository>
+                <repository>
+                    <id>typesafe</id>
+                    <name>Typesafe</name>
+                    <url>https://repo.typesafe.com/typesafe/releases/</url>
+                </repository>
+                <repository>
                     <id>jenkins-releases</id>
                     <name>Jenkins</name>
                     <url>https://repo.jenkins-ci.org/releases/</url>
                 </repository>
             </repositories>
+            <pluginRepositories>
+                <pluginRepository>
+                    <id>maven-central</id>
+                    <name>Maven Central</name>
+                    <url>https://repo1.maven.org/maven2/</url>
+                </pluginRepository>
+            </pluginRepositories>
         </profile>
 
         <!-- Profile to be used for the required annual Data Center performance and security review -->
@@ -434,7 +492,7 @@
                     <plugin>
                         <groupId>org.owasp</groupId>
                         <artifactId>dependency-check-maven</artifactId>
-                        <version>8.2.1</version>
+                        <version>13.1.0</version>
                         <configuration>
                             <!-- ignore all dependencies provided by the host system -->
                             <skipProvidedScope>true</skipProvidedScope>

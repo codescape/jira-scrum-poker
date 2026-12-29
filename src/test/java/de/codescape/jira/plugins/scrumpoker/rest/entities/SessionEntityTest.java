@@ -1,7 +1,7 @@
 package de.codescape.jira.plugins.scrumpoker.rest.entities;
 
-import com.fasterxml.jackson.databind.ObjectMapper;
 import org.junit.Test;
+import tools.jackson.databind.ObjectMapper;
 
 import java.util.List;
 import java.util.stream.Collectors;
