@@ -19,6 +19,7 @@ category: Administration
 * docs: prepare changelog for 2026 development
 * chore: fix typo in javadoc
 * chore: data center review 2026 results
+* fix: GitHub action without apt-get
 
 [Unreleased]: https://github.com/codescape/jira-scrum-poker/compare/25.12.1...HEAD
 
