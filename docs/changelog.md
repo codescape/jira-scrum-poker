@@ -20,6 +20,7 @@ category: Administration
 * chore: fix typo in javadoc
 * chore: data center review 2026 results
 * fix: GitHub action without apt-get
+* feat: prepare Docker setup for Jira 12
 
 [Unreleased]: https://github.com/codescape/jira-scrum-poker/compare/25.12.1...HEAD
 
