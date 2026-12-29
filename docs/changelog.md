@@ -22,6 +22,7 @@ category: Administration
 * fix: GitHub action without apt-get
 * feat: prepare Docker setup for Jira 12
 * feat: prepare for Jira 12
+* docs: update compatibility matrix
 
 [Unreleased]: https://github.com/codescape/jira-scrum-poker/compare/25.12.1...HEAD
 

@@ -19,8 +19,7 @@ Tip: Always install the latest version of Scrum Poker for Jira and keep it up to
 Scrum Poker for Jira is always developed against the latest version of Jira Server and Jira Data Center to ensure compatibility with all upcoming changes.
 To ensure compatibility with older versions of Jira Server and Jira Data Center the app Scrum Poker for Jira is also tested against the following long-term-support releases:
 
-* Jira Data Center 10.3.x
-* Jira Server and Jira Data Center 9.12.x
+* Jira Data Center 11.3.x
 
 ### Database support
 
@@ -38,7 +37,8 @@ Scrum Poker for Jira has a very broad range of supported versions of Jira Server
 
 | Jira Server & Data Center | Scrum Poker for Jira |
 |---------------------------|----------------------|
-| 11.0.x and newer          | use latest version   |
+| 12.0.x and newer          | use latest version   |
+| 11.0.x - 11.3.x           | use version 25.12.1  |
 | 10.0.x - 10.7.x           | use version 25.05.0  |
 | 9.4.x - 9.17.x            | use version 24.08.0  |
 | 8.20.x - 9.3.x            | use version 23.11.0  |
