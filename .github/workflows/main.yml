@@ -23,6 +23,7 @@ jobs:
                   curl -fsSL "https://packages.atlassian.com/mvn/maven-external/com/atlassian/amps/atlassian-plugin-sdk/${SDK_VERSION}/atlassian-plugin-sdk-${SDK_VERSION}.tar.gz" -o /tmp/atlassian-plugin-sdk.tar.gz
                   sudo tar -xzf /tmp/atlassian-plugin-sdk.tar.gz -C /opt
                   sudo ln -sfn "/opt/atlassian-plugin-sdk-${SDK_VERSION}" /opt/atlassian-plugin-sdk
+                  sudo chmod +x /opt/atlassian-plugin-sdk/bin/* /opt/atlassian-plugin-sdk/apache-maven-*/bin/*
                   echo "/opt/atlassian-plugin-sdk/bin" >> "$GITHUB_PATH"
             - name: Build Project
               run: atlas-mvn --batch-mode package
