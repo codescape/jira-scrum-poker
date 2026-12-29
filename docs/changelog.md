@@ -11,6 +11,12 @@ category: Administration
 
 ### [Unreleased]
 
+* ...
+
+### [26.12.0] - 2026-12-29
+
+**Scrum Poker supports Jira 12**
+
 * feat: ensure compatibility with Jira 11.3.1
 * test: access static member directly
 * test: improve code with sequenced access to results
@@ -24,6 +30,7 @@ category: Administration
 * feat: prepare for Jira 12
 * docs: update compatibility matrix
 
-[Unreleased]: https://github.com/codescape/jira-scrum-poker/compare/25.12.1...HEAD
+[Unreleased]: https://github.com/codescape/jira-scrum-poker/compare/26.12.0...HEAD
+[26.12.0]: https://github.com/codescape/jira-scrum-poker/compare/25.12.1...26.12.0
 
 {% include changelog-postface.md %}
